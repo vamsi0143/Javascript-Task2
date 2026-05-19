@@ -1,3 +1,5 @@
 JAVASCRIPT NOTES
     
-	https://github.com/NAVEENKUMAR2003301/batch32/blob/main/script.js
+https://github.com/NAVEENKUMAR2003301/batch32/blob/main/script.js
+	
+Task Submission Link: 	https://forms.gle/T4apR1TGnNC1iuJo6
