@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #312f2f;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.message {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;
+    color: white;
+}
+
+.search-box {
+    text-align: center;
+}
+
+input {
+    width: 250px;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+.buttons {
+    /* text-align: center; */
+    margin-bottom: 20px;
+
+
+}
+
+button {
+    padding: 10px 15px;
+    margin: 15px;
+    border: none;
+    background-color: black;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    color: coral;
+    cursor: pointer;
+    box-shadow: 0 0 10px greenyellow;
+}
+
+.add-btn {
+    background-color: green;
+}
+
+.remove-btn {
+    background-color: red;
+}
+
+.cart {
+    text-align: right;
+    margin: 40px;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+
+}
+
+.total {
+    text-align: right;
+    margin: 40px;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+    justify-content: center;
+}
+
+.card {
+
+    width: 350px;
+    height: 380px;
+    background-color: yellowgreen;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px gray;
+    cursor: pointer;
+}
+
+.card>img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+.card>p {
+    font-size: 15px;
+    font-weight: bold;
+}

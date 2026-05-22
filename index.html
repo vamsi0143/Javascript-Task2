@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Test</title>
-
+    <link rel="stylesheet" href="FinalTask.css">
 </head>
 
 <body>
@@ -125,7 +125,30 @@
     <!-- <script src="task4.js"></script> -->
     <!-- <script src="task5.js"></script> -->
     <!-- <script src="task6.js"></script> -->
-    <script src="task7.js"></script>
+    <!-- <script src="task7.js"></script> -->
+    <h2 align="center" style="color: red;"><u>Products List</u></h2>
+    <div class="buttons">
+        <button onclick="filterCategory('electronics')">Electronics</button>
+        <button onclick="filterCategory('jewelery')">Jewelery</button>
+        <button onclick="filterCategory(`men's clothing`)">Men's Clothing</button>
+        <button onclick="filterCategory(`women's clothing`)">Women's Clothing</button>
+        <div class="cart">
+            Cart Count: <span class="count">0</span>
+        </div>
+        <div class="total">
+            Total Price : $<span class="total-price">0</span>
+        </div>
+    </div>
+
+    <div class="search-box">
+        <div class="message">
+            Loading...
+        </div>
+        <input type="text" placeholder="Search Product. . . ." class="search">
+    </div><br><br>
+    <div id="products"></div>
+
+    <script src="FinalTask.js"></script>
 </body>
 
 </html>
